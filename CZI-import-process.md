@@ -1,0 +1,1 @@
+ImportCZI.m(filename) returns a directory of metadata and images. 
