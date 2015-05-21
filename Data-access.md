@@ -1,0 +1,1 @@
+Image scans, models, and model results should be stored somewhere so other people can see them, one day, once we are satisfied the models are good. 
