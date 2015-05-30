@@ -7,4 +7,6 @@
 
 The hope is, with this, Amira will be able to import this new directory as a single dicom stack with which to generate surface and volume information. 
 
-*Unresolved Question*: Is this code general enough to handle all stacks of dicoms? Will this code work on non-Windows installations of Matlab? Should this code be expanded to handle other file formats?
+*Unresolved Question*: Is this code general enough to handle all stacks of dicoms? Should this code be expanded to handle other file formats?
+
+*Known Problems*: Windows style filepaths cause consolidate.m to throw errors when attempting to copy files to a new directory on a non-Windows macine. Changes can be made to be made to automatically adopt the system's filepath convention.
